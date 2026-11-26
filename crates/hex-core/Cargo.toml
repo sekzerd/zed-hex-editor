@@ -1,0 +1,12 @@
+[package]
+name = "hex-core"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Constant-memory hex viewing and editing engine (memory-mapped, piece-table overlay)."
+license = "MIT"
+
+[dependencies]
+
+[target.'cfg(not(target_family = "wasm"))'.dependencies]
+memmap2 = "0.9"

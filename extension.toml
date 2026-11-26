@@ -1,0 +1,14 @@
+id = "hex-editor"
+name = "Hex Editor"
+version = "0.1.0"
+schema_version = 1
+authors = ["Zed Hex Editor contributors"]
+description = "Byte-level viewing and editing for any file — binary or text — built to stay fast on very large files."
+repository = "https://github.com/zed-extensions/hex-editor"
+
+[slash_commands.hex]
+description = "Hex dump a file, or a byte range of it: /hex <path> [offset] [length]"
+requires_argument = true
+
+[context_servers.hex-editor]
+name = "Hex Editor"

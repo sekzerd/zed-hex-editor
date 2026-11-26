@@ -1,0 +1,16 @@
+[package]
+name = "hex-cli"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Native engine behind the Zed hex editor: TUI, MCP server and scripting commands."
+license = "MIT"
+
+[[bin]]
+name = "hex"
+path = "src/main.rs"
+
+[dependencies]
+hex-core = { path = "../hex-core" }
+crossterm = "0.28"
+serde_json = "1"
